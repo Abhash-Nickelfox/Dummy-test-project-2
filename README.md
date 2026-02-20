@@ -1,46 +1,31 @@
 # ABC
 ## Description
-ABC is a Django project designed to provide a basic structure for web development. It includes a simple setup process and a basic project structure.
+ABC is a Django project designed to provide a basic structure for web development. It includes a set of features and tools to get started with building web applications.
 
 ## Setup
 To set up the project, follow these steps:
-1. **Create a virtual environment**: `python -m venv venv`
-2. **Activate the virtual environment**: 
+1. Create a virtual environment: `python -m venv venv`
+2. Activate the virtual environment: 
    - On Windows: `venv\Scripts\activate`
    - On Linux/Mac: `source venv/bin/activate`
-3. **Install dependencies**: `pip install django`
-4. **Navigate to the project directory**: `cd ABC`
-5. **Migrate the database**: `python manage.py migrate`
-6. **Run the development server**: `python manage.py runserver`
+3. Install the required packages: `pip install -r requirements.txt`
+4. Run migrations: `python manage.py migrate`
+5. Run the development server: `python manage.py runserver`
 
 ## Structure
 The project is structured as follows:
-```python
-ABC/
-    manage.py
-    ABC/
-        __init__.py
-        asgi.py
-        settings.py
-        urls.py
-        wsgi.py
-    app/
-        __init__.py
-        admin.py
-        apps.py
-        models.py
-        tests.py
-        urls.py
-        views.py
-        migrations/
-            __init__.py
-    venv/
-```
+- `abc/`: The main project directory.
+  - `abc/`: The project package.
+    - `settings.py`: Project settings.
+    - `urls.py`: Project URL configuration.
+    - `wsgi.py`: WSGI configuration.
+  - `apps/`: The directory for project apps.
+  - `manage.py`: The command-line utility for interacting with the project.
 
 ## Features
 The project includes the following features:
-- Basic Django setup
-- Simple project structure
-- Virtual environment setup
-- Database migration
-- Development server setup
+- User authentication and authorization
+- Basic URL routing
+- Database models for storing data
+- Templates for rendering HTML pages
+- Static file serving for CSS, JavaScript, and image files

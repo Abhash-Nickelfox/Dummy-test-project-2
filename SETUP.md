@@ -4,7 +4,7 @@ AI-Generated Django Project with Advanced Features
 
 ## Features Included
 
-mail, notification
+mail, notification, upload
 
 ## Setup Instructions
 
@@ -46,6 +46,8 @@ mail, notification
 mail_service generated
 ## notifications
 notifications generated
+## uploads
+uploads generated
 
 ## Additional Settings
 

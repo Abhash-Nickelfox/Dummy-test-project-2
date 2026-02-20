@@ -9,6 +9,7 @@ urlpatterns = [
     # Add more features here
     path('api/mail_service/', include('apps.mail_service.urls')),
     path('api/notifications/', include('apps.notifications.urls')),
+    path('api/uploads/', include('apps.uploads.urls')),
 ]
 
 if settings.DEBUG:
