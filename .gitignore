@@ -1,0 +1,22 @@
+node_modules
+.next
+out
+.env*.local
+*.log
+
+# Added by NFXinit
+node_modules/
+.next/
+dist/
+build/
+.env.*
+.DS_Store
+debug_*.txt
+tsconfig.tsbuildinfo
+
+# Added by NFXinit self-heal
+venv/
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
